@@ -1,19 +1,19 @@
 # My First Project
 
-This is a practise project for learing Git and GitHub.
+This is a practice project for learning Git and GitHub.
 
 ## Features
 
-- Simpel and easy to use
-- Well documanted code
-- Suppots multiple platfroms
+- Simple and easy to use
+- Well documented code
+- Supports multiple platforms
 
 ## Getting Started
 
-1. Clone the repositry
-2. Install dependancies
-3. Run the aplication
+1. Clone the repository
+2. Install dependencies
+3. Run the application
 
 ## Contributing
 
-Fell free to open issues and pull requets!
+Feel free to open issues and pull requests!
